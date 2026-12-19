@@ -1,5 +1,5 @@
 {
-    "last_updated": "19-12-2026 23:50",
+    "last_updated": "19-12-2026 23:55",
     "events": [
         {
             "title": "Bestuur SOCH + adviseur",
@@ -932,6 +932,16 @@
             "opmerking": ""
         },
         {
+            "title": "Husselen Tennis en Padel",
+            "start": "2027-03-07T09:30:00",
+            "end": "2027-03-07T13:00:00",
+            "starttijd": "09:30",
+            "eindtijd": "13:00",
+            "organisatie": "VIP",
+            "locatie": "Clubhuis Wilgendaal",
+            "opmerking": ""
+        },
+        {
             "title": "Algemene Ledenvergadering Coppi",
             "start": "2027-03-10T20:00:00",
             "end": "2027-03-10T22:00:00",
@@ -949,6 +959,16 @@
             "eindtijd": "22:30",
             "organisatie": "Herpinia",
             "locatie": "Clubhuis Wilgendaal",
+            "opmerking": ""
+        },
+        {
+            "title": "Paas husselen met Brunch",
+            "start": "2027-03-29T09:30:00",
+            "end": "2027-03-29T14:00:00",
+            "starttijd": "09:30",
+            "eindtijd": "14:00",
+            "organisatie": "VIP",
+            "locatie": "clubhuis Wilgendaal",
             "opmerking": ""
         },
         {
