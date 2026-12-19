@@ -1,5 +1,5 @@
 {
-    "last_updated": "19-12-2026 23:45",
+    "last_updated": "19-12-2026 23:50",
     "events": [
         {
             "title": "Bestuur SOCH + adviseur",
@@ -872,6 +872,16 @@
             "opmerking": ""
         },
         {
+            "title": "Carnaval Husselen (kom verkleed)",
+            "start": "2027-02-03T19:30:00",
+            "end": "2027-02-03T23:00:00",
+            "starttijd": "19:30",
+            "eindtijd": "23:00",
+            "organisatie": "VIP",
+            "locatie": "Clubhuis Wilgendaal",
+            "opmerking": ""
+        },
+        {
             "title": "Competitie Tennis",
             "start": "2027-02-11T19:00:00",
             "end": "2027-02-11T23:59:00",
@@ -908,6 +918,16 @@
             "starttijd": "20:30",
             "eindtijd": "22:30",
             "organisatie": "SOCH",
+            "locatie": "Clubhuis Wilgendaal",
+            "opmerking": ""
+        },
+        {
+            "title": "Algemene Ledenvergadering VIP",
+            "start": "2027-02-23T19:30:00",
+            "end": "2027-02-23T23:00:00",
+            "starttijd": "19:30",
+            "eindtijd": "23:00",
+            "organisatie": "VIP",
             "locatie": "Clubhuis Wilgendaal",
             "opmerking": ""
         },
